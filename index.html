@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🧠✨ Riddle Crossword - Jasmine</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>🧠✨ Riddle Crossword 🔥</h1>
+      <p class="subtitle">
+        Made by Jasmine (SSS2) • Level Up Your Brain Power 🧩
+      </p>
+
+      <div class="header">
+        <div>Level: <span id="level">1</span>/3 🔥</div>
+        <div>Time: <span id="timer">0</span>s ⏱️</div>
+        <div>Score: <span id="score">0</span> ⭐</div>
+      </div>
+
+      <div class="game-area">
+        <div id="grid" class="grid"></div>
+
+        <div class="clues">
+          <h2>➡️ Across</h2>
+          <ol id="across-clues"></ol>
+          <h2>⬇️ Down</h2>
+          <ol id="down-clues"></ol>
+        </div>
+      </div>
+
+      <div class="instructions">
+        <strong>🎮 How to Play:</strong><br />
+        • Solve the riddles and fill the grid<br />
+        • Click any white box to type<br />
+        • Use buttons below 🔥
+      </div>
+
+      <div class="controls">
+        <button onclick="checkAnswers()">✅ Check Answers</button>
+        <button onclick="giveHint()">💡 Hint (-10)</button>
+        <button onclick="clearBoard()">🗑️ Clear</button>
+        <button onclick="showAnswers()">👀 Show Answers</button>
+        <button onclick="toggleMusic()" id="musicBtn">🔊 Music On</button>
+        <button onclick="nextLevel()">Next Level →</button>
+        <button onclick="restartGame()">🔄 Restart</button>
+      </div>
+
+      <div id="message" class="message"></div>
+    </div>
+
+    <!-- Sounds -->
+    <audio id="bgMusic" loop>
+      <source
+        src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+        type="audio/mpeg"
+      />
+    </audio>
+    <audio id="winSound">
+      <source
+        src="https://assets.mixkit.co/sfx/preview/2965/2965.wav"
+        type="audio/wav"
+      />
+    </audio>
+    <audio id="correctSound">
+      <source
+        src="https://assets.mixkit.co/sfx/preview/2703/2703.wav"
+        type="audio/wav"
+      />
+    </audio>
+    <audio id="clickSound">
+      <source
+        src="https://assets.mixkit.co/sfx/preview/2964/2964.wav"
+        type="audio/wav"
+      />
+    </audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
